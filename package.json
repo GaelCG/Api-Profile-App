@@ -1,0 +1,21 @@
+{
+  "name": "camper-bot-profile-api",
+  "version": "1.0.0",
+  "description": "A clean Express REST API for Camper Bot's personal profile.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["nodejs", "express", "rest-api", "portfolio"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0",
+    "supertest": "^7.1.4"
+  }
+}
